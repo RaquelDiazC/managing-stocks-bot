@@ -2645,7 +2645,8 @@
     "macdsig:SOLUSDT:1795903200000": 1795909759198,
     "macdsig:DOGEUSDT:1795903200000": 1795909760125,
     "macdsig:DOGEUSDT:1796000400000": 1796005692043,
-    "hilosig:XLMUSDT:1796032800000": 1796039999646
+    "hilosig:XLMUSDT:1796032800000": 1796039999646,
+    "conv:J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump:2": 1796145834651
   },
   "rsiZone": {
     "BTCUSDT": "mid",
@@ -2671,74 +2672,18 @@
   },
   "siteDown": false,
   "wallSig": {
-    "Bi4rd5FH5bYEN8scZ7wevxNZyNmKHdaBcvewdPFxYdLt": "35fkKru3yr8Z3pcqGHsFWYu2XNM4FBAgSZNSqprfjLeogppt7jaTndpncDcmRPqTVLf5voMknpH3uDQtmnkTohW",
-    "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg": "3EyfivbTcx1wvXPHVc9f7SiYUqNnj9zL9fzqCgV6KUU88t5kKYVquxmErBKSAbdGyT2VFwx5JbjcRhBE8jmLGnHA",
-    "DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC": "4zHnkzcn9Y4a3nrXW52jqgWPQGVaVVAsew6KXv2JJhkFiVnLmcCkq6D7SG3GF8XpcaStUoL2zMN3ijybUutordTr",
-    "DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s": "675DwpZFxPZaESqPnEvUVtiCxieR53yLVbfUmWgrtehn7UVSsdtM9X6fvP3ojp3U983GtAUYRgqCSWuGYSFhpmVo",
-    "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2kT5o8B9y2166KhheK4EoM3YgT88cCftCWWc5BSFuArosM6QUFfo5Vmfmjdea9Ca4auGRPmiMrd2DGPETQZ2hkTA",
-    "J6TDXvarvpBdPXTaTU8eJbtso1PUCYKGkVtMKUUY8iEa": "2ZBYZmF7XKchmNL7c6xdDy7qAiPsvz2dBEMcyonbiatkxZjXWtsMz4VVgrphUNwLZgb1H7aGm89GgByzdvwx8qpR",
-    "D1H83ueSw5Nxy5okxH7VBfV4jRnqAK5Mm1tm3JAj3m5t": "WtG3viR47Xwb8BcPrAVefniTCSSr87BuDsCrf6JDyP83d1uCR7fXf2F4XPx7MngHykigzuBXY3C9UdC3TXXQQmT",
-    "831yhv67QpKqLBJjbmw2xoDUeeFHGUx8RnuRj9imeoEs": "5pC6EeMgwLa1DrLZusUWw6n4wcFLasxhZF8a7GeDCfkP9gjsnCoy3WxADmqCuFJyefDBi86mGnxi84DeWEmgrWtD",
-    "H31vEBxSJk1nQdUN11qZgZyhScyShhscKhvhZZU3dQoU": "55zhyo6Qgcgtw6A8iv7M36YRYwW2ARSeazfSQHHT6pYPsFPGuoQcfAEQuZmPB7KhYZRUYuC2qYSk95wbXMzGdhQA",
-    "3uz65G8e463MA5FxcSu1rTUyWRtrRLRZYskKtEHHj7qn": "3Vf8ZEWRVSkWNHWF7i19RJozJ3tUDuNA7SNPCi9B7s8s3SXxxic2uPMRR6tA1QDLaPorLJbTqTB3gR4sNxxEFYET"
+    "Bi4rd5FH5bYEN8scZ7wevxNZyNmKHdaBcvewdPFxYdLt": "v17Y3cM1pdBGocMP6ZospssDgHZTjsrUwmyKCMVr6gqGNYCaJuE25E2Yd8QrNY9FerM16jzc1RSB6S2VndWdgwZ",
+    "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg": "4x5CVGubkXUMLMecVqB6YRJv3tmUP6WMbza8EEFuZB54hhyNWUhbAnGCNCMoZbtKC8pKZJEjPkMVMGhGqSDagbBL",
+    "DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC": "3VrWRgKdsxu6ooCAU8P6HZRf1aFstdrswkDbDmnyPvDaCqEToxyLQ1vUYVA6rXXv7WsMHfcCHKxC31FF1CDobbNL",
+    "DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s": "3LKZ6AMYuQAxBEzSmMZ25itrdKDk8Wf8WjxboSZcpMR9QQmbE7SFdSvCygxW4UhFSroXaAtm33hhGY3AtTTZMX2p",
+    "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2mq3mk8GC5hSUBB5qpSE63HRMr9nZ9JRig54ib8Aj9WpJ4PVFK4fdEUN6kMYFZNREs2rC8CdGTGsHhmYX6PLHXrB",
+    "J6TDXvarvpBdPXTaTU8eJbtso1PUCYKGkVtMKUUY8iEa": "2UmKZ1SqaHX8fRAWZ7rRS8BbjqrgozYd3y6w4tB4b2J6AqfUxehDfNZHfXczk6gMMqgBFTCK7hNjeAVjxSBbcJTn",
+    "D1H83ueSw5Nxy5okxH7VBfV4jRnqAK5Mm1tm3JAj3m5t": "aaR1H59Q5x31g1Bj57FyVDzZTJyczrXpTLjyoHnr8QBovXaN9PCZiHoGLw6iwXaofvmtDSsmLoFTGjfv6GHEeja",
+    "831yhv67QpKqLBJjbmw2xoDUeeFHGUx8RnuRj9imeoEs": "5seES3b3pRQzz6NKMvwrRGk6QFYUU2JWxLTm6f4kC7kAckGFb3PFi3Mi6mBKaB9PmAUVo73NnvsonuFUYmuU1gyo",
+    "H31vEBxSJk1nQdUN11qZgZyhScyShhscKhvhZZU3dQoU": "4zeA2C4hpKCnJZ7eA7NRFoq9Wy4WDB98rdAFjKFWCXbBeVnaoxxSqqEeotzPh71ip6V5tasU83Zpu2zLsQwDD43",
+    "3uz65G8e463MA5FxcSu1rTUyWRtrRLRZYskKtEHHj7qn": "2RgNY3jRYaaHx4JTEoCckB3q5MEWkA9qo5bT83npi6NLxbHuFSUKfJjPjcPUrL3bTCpDYbT47Q1YQuY2ctwjmLSr"
   },
   "buys": [
-    {
-      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-      "sym": "$TSLAx",
-      "name": "Sheep #5",
-      "ts": 1796005694713,
-      "usd": 0.09680940940000088,
-      "liq": 2385909.66
-    },
-    {
-      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-      "sym": "$TSLAx",
-      "name": "Sheep #5",
-      "ts": 1796005694845,
-      "usd": 0.21415659539999887,
-      "liq": 2385909.66
-    },
-    {
-      "mint": "13upyq2JdzHwEbsMLcwDcnHPuU8rNBaSHxhmpD1Ppump",
-      "sym": "$BPASS2",
-      "name": "Pain #6",
-      "ts": 1796005695354,
-      "usd": 0.000001388,
-      "liq": 1414.09
-    },
-    {
-      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-      "sym": "$TSLAx",
-      "name": "Sheep #5",
-      "ts": 1796040002696,
-      "usd": 0.07386606240000035,
-      "liq": 2354849.83
-    },
-    {
-      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-      "sym": "$TSLAx",
-      "name": "Sheep #5",
-      "ts": 1796040002871,
-      "usd": 0.24463643080000017,
-      "liq": 2354849.83
-    },
-    {
-      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-      "sym": "$TSLAx",
-      "name": "Sheep #5",
-      "ts": 1796040003035,
-      "usd": 0.08318504010000094,
-      "liq": 2354849.83
-    },
-    {
-      "mint": "Ew1vjrfEMSDypWvo9h8JKHaDSB3hVVBRCuAmLCREpump",
-      "sym": "$RUSTLESMOM",
-      "name": "Pain #6",
-      "ts": 1796040003494,
-      "usd": 0.000001371,
-      "liq": 1395.44
-    },
     {
       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "sym": "$PUMP",
@@ -2778,6 +2723,46 @@
       "ts": 1796087616588,
       "usd": 0.01847829970000257,
       "liq": 2364889.66
+    },
+    {
+      "mint": "J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump",
+      "sym": "$DANIEL",
+      "name": "LUKEY #4",
+      "ts": 1796145831891,
+      "usd": 1.4278363149551851,
+      "liq": 0
+    },
+    {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "sym": "$PUMP",
+      "name": "Sheep #5",
+      "ts": 1796145832181,
+      "usd": 0.0000029009999999999994,
+      "liq": 19340337.7
+    },
+    {
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "sym": "$TSLAx",
+      "name": "Sheep #5",
+      "ts": 1796145832372,
+      "usd": 0.24980895325000005,
+      "liq": 2383951.09
+    },
+    {
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "sym": "$TSLAx",
+      "name": "Sheep #5",
+      "ts": 1796145832511,
+      "usd": 0.06701985074999998,
+      "liq": 2383951.09
+    },
+    {
+      "mint": "J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump",
+      "sym": "$DANIEL",
+      "name": "Felix #10",
+      "ts": 1796145834393,
+      "usd": 0.27010155197052,
+      "liq": 0
     }
   ],
   "lastDigest": "2026-11-29"

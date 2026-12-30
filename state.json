@@ -35,7 +35,7 @@
     "hilosig:XLMUSDT:1783890000000": 1783894069687,
     "macdsig:ETHUSDT:1783893600000": 1783897438595,
     "hilosig:ETHUSDT:1783893600000": 1783897438595,
-    "m24:ANSEM:u": 1798093687496,
+    "m24:ANSEM:u": 1798665861284,
     "rsi:BTCUSDT:low": 1798426860531,
     "m24:HEDGE:u": 1788127838238,
     "macdsig:XLMUSDT:1783951200000": 1783956507292,
@@ -44,7 +44,7 @@
     "rsi:DOGEUSDT:low": 1798426861850,
     "m1h:CZ:d": 1797532839300,
     "m24:CHANCE:d": 1797799556432,
-    "m1h:ANSEM:u": 1794363568586,
+    "m1h:ANSEM:u": 1798665861284,
     "conv:2n7dcVzeKi3z7PyU7iu5dL4GboHjZjQ7TdtdRVtwpump:2": 1784021054605,
     "hilosig:ETHUSDT:1784023200000": 1784026808452,
     "macdsig:XLMUSDT:1784023200000": 1784026809280,
@@ -160,7 +160,7 @@
     "hilosig:SOLUSDT:1784764800000": 1784769214176,
     "hilosig:ETHUSDT:1784775600000": 1784781269545,
     "hilosig:SOLUSDT:1784775600000": 1784781269820,
-    "rsi:XLMUSDT:low": 1798426861586,
+    "rsi:XLMUSDT:low": 1798665860629,
     "move:DOGEUSDT:down": 1796488725671,
     "conv:2GfoVEPtJTRuSUv4YBa7w7EMiDo6tDZR5y4b7Bzepump:2": 1784846115229,
     "conv:4z4Z4ZUwxBh6s7wun6Byd5yofrFywoZko1Z2z6eTpump:2": 1784846115229,
@@ -2647,7 +2647,7 @@
     "macdsig:DOGEUSDT:1796000400000": 1796005692043,
     "hilosig:XLMUSDT:1796032800000": 1796039999646,
     "conv:J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump:2": 1796145834651,
-    "pxb:BTCUSDT:58000": 1798643454077,
+    "pxb:BTCUSDT:58000": 1798665859573,
     "conv:7HREvUpgzEMc1GqCWUNy1Es4dzNieyWAdATwPhf7pump:2": 1796316333324,
     "conv:HVfi7UgahU4aGQMZ3BFN5t2WnwVyFWYoSpAkV37Wpump:2": 1796374886778,
     "conv:A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump:4": 1796374886778,
@@ -2658,7 +2658,7 @@
     "hilosig:ETHUSDT:1796684400000": 1796690259713,
     "macdsig:XLMUSDT:1796684400000": 1796690260555,
     "hilosig:DOGEUSDT:1796684400000": 1796690260835,
-    "mliq:CZ": 1798643455962,
+    "mliq:CZ": 1798665861606,
     "macdsig:ETHUSDT:1797012000000": 1797017867488,
     "macdsig:XLMUSDT:1797170400000": 1797177138497,
     "hilosig:SOLUSDT:1797220800000": 1797227835014,
@@ -2693,7 +2693,7 @@
     "ETHUSDT": "mid",
     "SOLUSDT": "mid",
     "XRPUSDT": "mid",
-    "XLMUSDT": "mid",
+    "XLMUSDT": "low",
     "DOGEUSDT": "mid"
   },
   "sigSeen": {
@@ -2712,50 +2712,18 @@
   },
   "siteDown": false,
   "wallSig": {
-    "Bi4rd5FH5bYEN8scZ7wevxNZyNmKHdaBcvewdPFxYdLt": "4buttHumZqTyUSVUoW2uQo3u7WJHveqkgHMiszszBywpyyFz454dTt1YUeAcQ1J6zp56choHqKEq5DV9RPtvsJKA",
-    "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg": "3Yd9kd3uLAUzpgj1ttUh6CCeUMMxNw3RgVT6sV5YgYcjtgcJPoPsdEEDXtWzhPJybv2PMmKab5JsvpEivMbRE8fn",
-    "DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC": "4T7WJ6UTfNFQTmDe2FyGccCCzyNThJJkakwCWLjKYUTZUa3WDfAvzZfpJMHX1FeRp3xcyUEe596ZsV8tfKjPQyiY",
-    "DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s": "26tKXJ6nxWVs6U67ewACcbQDL2533txZwn2zFSwF6dm9oSzmArRnjWvRM5Bx3dTtcPdHMfDzQ5ddzxty78kju4nD",
-    "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "5KQtQGBApcQXkQSaadB3E6UbArmSCd4484Y7cFDVxKW9dkncu2zVesvk5Ck2p2AUTDiw1f3LUimXHffVwQsKGmZU",
-    "J6TDXvarvpBdPXTaTU8eJbtso1PUCYKGkVtMKUUY8iEa": "2xJYdMw1P9bxrdy2rex4iM5bY8N7fkrCuw1Hzb8MUUoXxB1gxNt7JGFni7edDbKbCa95Tc9cbGmJSMGs4K7sj78b",
-    "D1H83ueSw5Nxy5okxH7VBfV4jRnqAK5Mm1tm3JAj3m5t": "4XYRujW92WhNEpeusZgsBJUYRtJpjG1TZ5Ms2vXeic7m35FUSqgefwyrqFV6zgarKnUTsErPwfdvaojzY7GszgAZ",
-    "831yhv67QpKqLBJjbmw2xoDUeeFHGUx8RnuRj9imeoEs": "62UvAsUhqvJj2ndkZHeJap8zMmKM7ZBd3jQXhU6GCiPE5LapNFuFS1xam9cXYyprqyjZ7TfAgcp9kBdL6VgaViE9",
-    "H31vEBxSJk1nQdUN11qZgZyhScyShhscKhvhZZU3dQoU": "2jfUYUVY27ou11eM15gJXeTapoJBZRhyQjWyLwDxFH5rentSWMuUn2E5M4xJM8DQdg4qtwzM5wpxrGDnZf2LbtAn",
-    "3uz65G8e463MA5FxcSu1rTUyWRtrRLRZYskKtEHHj7qn": "2VC6P3qdKKBtyXwHj965YsfbfaGjEfUyR9dyKpP2kyirjjw8gmVHwAjNZamyzcDFcjebMAVEkgnB5neDwqcuXWAa"
+    "Bi4rd5FH5bYEN8scZ7wevxNZyNmKHdaBcvewdPFxYdLt": "2mbgVERVscdz9MhVDeCPaYxtrqEyxijYsKk5JgxQU36oo8ErH1dyDKUYcaiMsLmqN6rQWY6CWnJQwZjBmaRVkHze",
+    "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg": "5BVe4Boz6eUBK6JKHdHHjjULZs1wU8EFEY5YfJtsU2bcJA8Zt8H4znptwn7raFwaA1L4xM9ByzeEDW4vWAAxNbYX",
+    "DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC": "4ewoDBRKeZ2ibjk3DgSQmMjm77y8jSp9kbyMinPPq9gUTHXi5NauvtnmprBm4TDn89yFbAkpCyK4krCgvGsp9cFy",
+    "DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s": "2Ma4UDoYpefD455GQWwxCUsLhg2aSwK69MBRvh4K84aywg4bQH5F4sRNCMCXjepUJxa7VgDBBAkfsbBNUGhXVpE2",
+    "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "98q57VFecUUbyh9oySd9HS3owtzZ1HEqrd3mwTe5CtqYAhjq9Xbp4nmvJWsTDcBmkUam5RioQ7oauUJ5mz8UGfE",
+    "J6TDXvarvpBdPXTaTU8eJbtso1PUCYKGkVtMKUUY8iEa": "3qP8wjLJ8zqyBcAq9bwj89CdbLQepS1fU4UCkGtWNuBQPQotYVzXVMtpu8WJNM96MQZ4V1DKTjUik5qYTw5e6621",
+    "D1H83ueSw5Nxy5okxH7VBfV4jRnqAK5Mm1tm3JAj3m5t": "g2JXR2dYmTDP681FWkJzznqXvkQWk11DWNFsyQRoyDEDBGQ2wpqMtrkqs4epE6chv32FfnPZmJEpwCbbbUJCG4W",
+    "831yhv67QpKqLBJjbmw2xoDUeeFHGUx8RnuRj9imeoEs": "64UquHiaHoDM5ix9T1goPXNvy7UuPZSx3AGs2RsL7xdLVH8bMUqsiqzCBDBbjW9rwpiNRp362nz6CzLFzbNPQ4eb",
+    "H31vEBxSJk1nQdUN11qZgZyhScyShhscKhvhZZU3dQoU": "5XAfz74veU77Zdbnr77tA9rh3TkfLjputNN3LePTXa7x3awP9phoa93F2MY3NX24f2rRC2UmqM9GNdgenn1gf8JS",
+    "3uz65G8e463MA5FxcSu1rTUyWRtrRLRZYskKtEHHj7qn": "3Batke9CHVgZRUzxZDtdZTHbD9EFwWaGUEfQnvJkLxuqKjPFksu6TLVnfsqgeY2mpinvBGt4RkLSxjdtEtVHrBn9"
   },
   "buys": [
-    {
-      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "sym": "$USDC",
-      "name": "Sheep #5",
-      "ts": 1798571520603,
-      "usd": 0.00111189991,
-      "liq": 1831062.28
-    },
-    {
-      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "sym": "$USDC",
-      "name": "Sheep #5",
-      "ts": 1798571520697,
-      "usd": 0.0011118999099999998,
-      "liq": 1831062.28
-    },
-    {
-      "mint": "8pJJtioqHtwwAJjB8YKB3RZeWWJaqiKuwijzhXwqpump",
-      "sym": "$VAR",
-      "name": "Pain #6",
-      "ts": 1798571520884,
-      "usd": 0.00004887,
-      "liq": 41164.2
-    },
-    {
-      "mint": "Ertpg4zHSESvvwDmv1WLv7h8BpypZLLjTi2DDFnEpump",
-      "sym": "$TENEO",
-      "name": "Pain #6",
-      "ts": 1798571521044,
-      "usd": 0.00004575,
-      "liq": 39754.51
-    },
     {
       "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "sym": "$WBTC",
@@ -2843,7 +2811,23 @@
       "ts": 1798643457790,
       "usd": 0.00003032,
       "liq": 31373.09
+    },
+    {
+      "mint": "9indmXdjZpXQYF5wDPSG2aTk87VMUABJAYVe4YksTAm4",
+      "sym": "$FYP",
+      "name": "Sheep #5",
+      "ts": 1798665863392,
+      "usd": 2.3915000000000003e-8,
+      "liq": 5.34
+    },
+    {
+      "mint": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
+      "sym": "$USFF",
+      "name": "Sheep #5",
+      "ts": 1798665863509,
+      "usd": 1.1409901789999999,
+      "liq": 1455389.23
     }
   ],
-  "lastDigest": "2026-12-28"
+  "lastDigest": "2026-12-30"
 }
